@@ -1,2 +1,2 @@
 # SALUD-VIDA-DISCOTEK
-Proyecto de html, css, github y visal studio code 
+Proyecto de html, css, Github y Visual Studio Code 
